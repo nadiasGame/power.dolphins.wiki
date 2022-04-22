@@ -18,3 +18,5 @@ Testing
 Done
 
 Vi vill dela in det viktigaste delarna som en MVP//Produktmål (en första version) så att man kan se det under Milestone osv
+
+Dela alla EPICS till mindre issues och kolla om vi är på "rätt bana" enligt kunden // maja
