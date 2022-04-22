@@ -1,1 +1,18 @@
 Welcome to the power.dolphins wiki!
+
+* Skapa Github repository
+* Bjud in alla så att vi kan börja på Projects
+
+Funderat på att “ta bort” vissa specifikationer eller behandla dom som ogjorda EPICS längst ner i backloggen såsom “koppling till nuvarande scanners”
+
+* Gör npx create-react-app
+
+Kan vara bra att fixa issue labels direkts
+
+Vilka columns vill vi ha?
+
+Project backlog
+Sprint backlog
+In progress
+Testing
+Done
