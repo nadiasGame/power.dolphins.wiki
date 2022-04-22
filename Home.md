@@ -16,3 +16,5 @@ Sprint backlog
 In progress
 Testing
 Done
+
+Vi vill dela in det viktigaste delarna som en MVP//Produktmål (en första version) så att man kan se det under Milestone osv
