@@ -35,3 +35,5 @@ Vi funderar på om sprinten måste vara hela veckan eller om det ska vara flera 
 Vi klungar ihop att “lägga grunden” i steg 1 så att vi kan börja bygga på olika delar utan att kollidera.
 
 Böckerna och deras databas känns som prio 1, så att man har en bas att bygga resten på senare.
+
+kodade grunderna för navigering och en databas i form av en redux store som en placeholder for en riktigt databas.
