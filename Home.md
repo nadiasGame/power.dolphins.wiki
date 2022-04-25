@@ -23,3 +23,14 @@ Dela alla EPICS till mindre issues och kolla om vi är på "rätt bana" enligt k
 
 Vi ska ha 2 veckors sprintplaning.
 Måndag till torsdag- daily scrum- stand upp möte.
+
+--- 25 April ---
+Dagens:
+Vi börjar med att göra en sprint planering
+
+
+Vi funderar på om sprinten måste vara hela veckan eller om det ska vara flera sprintar på en vecka, så att man kan köra “ett steg i taget”
+
+Vi klungar ihop att “lägga grunden” i steg 1 så att vi kan börja bygga på olika delar utan att kollidera.
+
+Böckerna och deras databas känns som prio 1, så att man har en bas att bygga resten på senare.
