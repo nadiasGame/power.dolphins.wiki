@@ -25,7 +25,8 @@ Vi ska ha 2 veckors sprintplaning.
 Måndag till torsdag- daily scrum- stand upp möte.
 
 --- 25 April ---
-Dagens:
+
+
 Vi börjar med att göra en sprint planering
 
 
