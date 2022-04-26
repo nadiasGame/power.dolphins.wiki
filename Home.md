@@ -26,7 +26,6 @@ Måndag till torsdag- daily scrum- stand upp möte.
 
 --- 25 April ---
 
-
 Vi börjar med att göra en sprint planering
 
 
@@ -37,3 +36,7 @@ Vi klungar ihop att “lägga grunden” i steg 1 så att vi kan börja bygga p�
 Böckerna och deras databas känns som prio 1, så att man har en bas att bygga resten på senare.
 
 kodade grunderna för navigering och en databas i form av en redux store som en placeholder for en riktigt databas.
+
+-- 26 April --
+
+Vi delade upp lite arbete och satsade på att göra nån form av startsida som visar böcker och ett inlogg för Admins.
