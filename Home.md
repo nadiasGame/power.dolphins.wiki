@@ -40,3 +40,9 @@ kodade grunderna för navigering och en databas i form av en redux store som en 
 -- 26 April --
 
 Vi delade upp lite arbete och satsade på att göra nån form av startsida som visar böcker och ett inlogg för Admins.
+
+Vi insåg också behovet av en profil sida för alla användare där man  kan ändra sitt lösenord och lite så.
+
+Vi ville också ha pin kod på alla korten så inte tjuvar kan sno korten och låna ut böcker i andras namn.
+
+Vi jobbade också på ett sökfält för böckerna och lite styling all around.
