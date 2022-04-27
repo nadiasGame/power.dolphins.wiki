@@ -46,3 +46,7 @@ Vi insåg också behovet av en profil sida för alla användare där man  kan ä
 Vi ville också ha pin kod på alla korten så inte tjuvar kan sno korten och låna ut böcker i andras namn.
 
 Vi jobbade också på ett sökfält för böckerna och lite styling all around.
+
+-- 27 April --
+
+Vi splittar upp våran sprint backlogg till 2 stycken backloggs för att enklare visa vad som omfattas av vecka 1 och vecka 2.
