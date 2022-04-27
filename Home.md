@@ -52,3 +52,6 @@ Vi jobbade också på ett sökfält för böckerna och lite styling all around.
 ~~Vi splittar upp våran sprint backlogg till 2 stycken backloggs för att enklare visa vad som omfattas av vecka 1 och vecka 2.~~
 
 vi adderade så att man nu kan lägga till både en bok och en ny användare.
+
+vi la till en banner på toppen av home som man kan sätta in tex nya böcker som kommit till biblioteket.
+
