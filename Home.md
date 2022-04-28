@@ -57,3 +57,14 @@ vi la till en banner på toppen av home som man kan sätta in tex nya böcker so
 
 Vi gjorde en figma skiss så att vi skulle ha en övergripande bild över kodningen.
 
+-- 28 April --
+
+Vi delade upp Admin.js i flera componenter så den blev lättare att läsa och förstå.
+
+Vi la till byta sin pin och se vilka böcker man har lånat och när dom ska lämnas tillbaka.
+
+vi fixade även så man kan låna och lämna tillbaka böcker.
+
+man kan nu även lägga till texter eller videos i bannern.
+
+
