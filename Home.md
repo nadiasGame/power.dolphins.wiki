@@ -55,3 +55,5 @@ vi adderade så att man nu kan lägga till både en bok och en ny användare.
 
 vi la till en banner på toppen av home som man kan sätta in tex nya böcker som kommit till biblioteket.
 
+Vi gjorde en figma skiss så att vi skulle ha en övergripande bild över kodningen.
+
