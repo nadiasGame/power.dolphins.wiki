@@ -1,5 +1,7 @@
 ## Med MVP ska man kunna:
 
+Se alla böcker som biblioteket har.
+
 Logga in som en admin.
 
 Lägga till, ta bort och redigera böcker och användare.
